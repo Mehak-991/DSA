@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Mehak-991/leetcode-ques/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Mehak-991/leetcode-ques/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/Mehak-991/leetcode-ques/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/Mehak-991/leetcode-ques/tree/master/0278-first-bad-version) |
 | [2040-kth-smallest-product-of-two-sorted-arrays](https://github.com/Mehak-991/leetcode-ques/tree/master/2040-kth-smallest-product-of-two-sorted-arrays) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Mehak-991/leetcode-ques/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/Mehak-991/leetcode-ques/tree/master/3134-find-the-median-of-the-uniqueness-array) |
@@ -274,4 +275,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Mehak-991/leetcode-ques/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Mehak-991/leetcode-ques/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
